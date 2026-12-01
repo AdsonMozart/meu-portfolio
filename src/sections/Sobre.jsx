@@ -59,7 +59,7 @@ export const Sobre = () => {
                 de entrega até a produção.
               </p>
               <p>
-                Quando não estou codando, estou sembre buscando explorar novas tecnologias, contribuindo
+                Quando não estou codando, estou sempre buscando explorar novas tecnologias, contribuindo
                 em projetos, realizando desafios, me atualizando em fóruns da comunidade sobre o avanço tech
                 para permanecer sempre em evolução e entregando soluções de alta qualidade.
               </p>

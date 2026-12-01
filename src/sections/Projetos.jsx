@@ -10,6 +10,14 @@ const projects = [
     tags: ["React", "Typescript", "Java", "MySQL", "Stripe Payment", "Docker"],
     link: "https://bilheteria-digital.vercel.app",
     github: "https://github.com/AdsonMozart/bilheteria-digital.git"
+  },
+  {
+    title: "Calculadora Digital",
+    description: "Uma calculadora digital comum com registro de operações.",
+    image:"projeto_calculadora.png",
+    tags: ["React", "Tailwind CSS", "CSS"],
+    link: "https://github.com/AdsonMozart/calculadora",
+    github: "https://github.com/AdsonMozart/calculadora"
   }
 ]
 
@@ -86,7 +94,7 @@ export const Projetos = () => {
         {/* View all CTA */}
         <div className="text-center mt-12 animate-fade-in animation-delay-500">
           <AnimatedBorderButton>
-            View All Projects
+            Ver todos os projetos
               <ArrowUpRight className="w-5 h-5"/> 
           </AnimatedBorderButton>
         </div>
