@@ -18,6 +18,14 @@ const projects = [
     tags: ["React", "Tailwind CSS", "CSS"],
     link: "https://github.com/AdsonMozart/calculadora",
     github: "https://github.com/AdsonMozart/calculadora"
+  },
+  {
+    title: "ToDo List",
+    description: "Gerenciador de tarefas diárias por listagem.",
+    image:"projeto_todolist.png",
+    tags: ["React", "Tailwind CSS", "CSS"],
+    link: "https://adsonmozart-todolist.vercel.app",
+    github: "https://github.com/AdsonMozart/ToDo-List"
   }
 ]
 
