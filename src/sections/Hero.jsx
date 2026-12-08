@@ -7,13 +7,11 @@ const skills = [
   "Java",
   "C#",
   "React",
-  "Next.js",
   "Tailwind CSS",
   "TypeScript",
   "Python",
   "MySQL",
   "PostgreSQL",
-  "MongoDB",
   "Docker",
   "Git/Github",
   "Inteligência Artificial",
@@ -73,7 +71,7 @@ export const Hero = () => {
             <Button size="lg" onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}>
                Contate-me<ArrowRight className="w-5 h-5"/>
             </Button>
-            <AnimatedBorderButton>
+            <AnimatedBorderButton href="/ADSON MOZART SANTOS PAIXAO.pdf" download="ADSON MOZART SANTOS PAIXAO.pdf">
                 <Download className="w-5 h-5" />
                 Download CV
             </AnimatedBorderButton>
@@ -166,7 +164,7 @@ export const Hero = () => {
       animate-fade-in animation-delay-800"
       >
         <a
-          href="#about"
+          href="#sobre"
           className="flex flex-col items-center gap-2 text-muted-foreground hover:text-primary transition-colors group"
         >
           <span className="text-xs uppercase tracking-wider">Scroll</span>
